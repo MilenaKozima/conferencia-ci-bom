@@ -1,0 +1,2670 @@
+{
+ "codigos": {
+  "2210110500": {
+   "pt": "MOCK-UP EXTERNO 9KCH",
+   "en": "ODU MOCK UP 9KCH",
+   "peso": null,
+   "pn": "93533269093555",
+   "origem": "Importado"
+  },
+  "2200110500": {
+   "pt": "MOCK-UP INTERNO 9KCH",
+   "en": "IDU MOCK UP 9KCH",
+   "peso": null,
+   "pn": "91845268312385",
+   "origem": "Importado"
+  },
+  "1150110500": {
+   "pt": "PARAFUSO AUTOATARRAXANTE CABEÇA PANELA ST4,2X12",
+   "en": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+   "peso": 0.0014,
+   "pn": "97209665428707",
+   "origem": "Importado"
+  },
+  "1150110501": {
+   "pt": "PARAFUSO SEXTAVADO FLANGEADO ST4,8X16",
+   "en": "HEX FLANGE TAPPING SCREW ST4.8X16",
+   "peso": 0.0033,
+   "pn": "93297102822512",
+   "origem": "Importado"
+  },
+  "1150110502": {
+   "pt": "PORCA FLANGEADA M8 ZINCADA",
+   "en": "FLANGE NUT M8 ZINC PLATED",
+   "peso": 0.0045,
+   "pn": "94937045052855",
+   "origem": "Importado"
+  },
+  "1120110500": {
+   "pt": "ABRAÇADEIRA NYLON 3,6X160 PRETA",
+   "en": "NYLON CABLE TIE 3.6X160 BLACK",
+   "peso": 0.0007,
+   "pn": "97654259874717",
+   "origem": "Importado"
+  },
+  "1120110501": {
+   "pt": "ABRAÇADEIRA NYLON ALTA TEMPERATURA 4,8X150",
+   "en": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+   "peso": 0.0008,
+   "pn": "95292474116677",
+   "origem": "Importado"
+  },
+  "1130110500": {
+   "pt": "SENSOR NTC 10K TUBULAÇÃO",
+   "en": "NTC TEMPERATURE PROBE 10K PIPE",
+   "peso": 0.028,
+   "pn": "94731976863353",
+   "origem": "Importado"
+  },
+  "1130110501": {
+   "pt": "SENSOR NTC 10K AMBIENTE",
+   "en": "NTC TEMPERATURE PROBE 10K ROOM",
+   "peso": 0.021,
+   "pn": "97140831600869",
+   "origem": "Importado"
+  },
+  "1130410500": {
+   "pt": "MÓDULO WI-FI WLM-2",
+   "en": "SMART CONTROL MODULE WLM-2",
+   "peso": 0.0095,
+   "pn": "94467365326808",
+   "origem": "Importado"
+  },
+  "1130710500": {
+   "pt": "COMANDO SEM FIO RC-Z7 SEM PILHAS",
+   "en": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+   "peso": 0.071,
+   "pn": "97179375418820",
+   "origem": "Importado"
+  },
+  "1900110500": {
+   "pt": "ELETRODO DE BRASAGEM COBRE-FÓSFORO 2,5X500",
+   "en": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+   "peso": 0.0035,
+   "pn": "91208723355251",
+   "origem": "Importado"
+  },
+  "1900110501": {
+   "pt": "ELETRODO DE BRASAGEM PRATA 2% 2,0X500",
+   "en": "BRAZING ROD SILVER 2% 2.0X500",
+   "peso": 0.0006,
+   "pn": "94779044351292",
+   "origem": "Importado"
+  },
+  "1110710500": {
+   "pt": "VÁLVULA 4 VIAS STV-10 230V",
+   "en": "4-WAY VALVE BODY STV-10 230V",
+   "peso": 0.108,
+   "pn": "93121951072463",
+   "origem": "Importado"
+  },
+  "1130210500": {
+   "pt": "BOBINA DA VÁLVULA 4 VIAS 230V",
+   "en": "4-WAY VALVE SOLENOID COIL 230V",
+   "peso": 0.101,
+   "pn": "93389762711348",
+   "origem": "Importado"
+  },
+  "1110410500": {
+   "pt": "CHICOTE DE ALIMENTAÇÃO DO COMPRESSOR 3P",
+   "en": "COMPRESSOR POWER HARNESS 3P",
+   "peso": 0.061,
+   "pn": "97046962420705",
+   "origem": "Importado"
+  },
+  "1120210500": {
+   "pt": "AMORTECEDOR DE BORRACHA DO COMPRESSOR",
+   "en": "COMPRESSOR RUBBER DAMPER",
+   "peso": 0.012,
+   "pn": "98862225633571",
+   "origem": "Importado"
+  },
+  "1160410500": {
+   "pt": "SACO PLÁSTICO PE EVAPORADORA",
+   "en": "PE PACKING BAG INDOOR UNIT",
+   "peso": 0.045,
+   "pn": "95833440271762",
+   "origem": "Importado"
+  },
+  "1160100500": {
+   "pt": "MANUAL DE INSTALAÇÃO PT/ES",
+   "en": "INSTALLATION MANUAL PT/ES",
+   "peso": 0.045,
+   "pn": "96112133290599",
+   "origem": "Nacional"
+  },
+  "1160300500": {
+   "pt": "ETIQUETA DE IDENTIFICAÇÃO DO PRODUTO",
+   "en": "PRODUCT RATING LABEL",
+   "peso": 0.002,
+   "pn": "98066284809787",
+   "origem": "Nacional"
+  },
+  "1100110500": {
+   "pt": "GABINETE DA EVAPORADORA",
+   "en": "INDOOR CASING",
+   "peso": 0.92,
+   "pn": "92027344436648",
+   "origem": "Importado"
+  },
+  "1100210500": {
+   "pt": "TAMPA FRONTAL DA EVAPORADORA",
+   "en": "INDOOR FRONT PANEL",
+   "peso": 0.64,
+   "pn": "91346197705044",
+   "origem": "Importado"
+  },
+  "1100310500": {
+   "pt": "DEFLETOR DE AR HORIZONTAL",
+   "en": "HORIZONTAL LOUVER",
+   "peso": 0.18,
+   "pn": "94577057575221",
+   "origem": "Importado"
+  },
+  "1100410500": {
+   "pt": "HÉLICE TANGENCIAL DA EVAPORADORA",
+   "en": "CROSS FLOW FAN WHEEL",
+   "peso": 0.31,
+   "pn": "95947004916124",
+   "origem": "Importado"
+  },
+  "1100910500": {
+   "pt": "FILTRO DE AR (PAR)",
+   "en": "AIR FILTER MESH PAIR",
+   "peso": 0.06,
+   "pn": "93921124840187",
+   "origem": "Importado"
+  },
+  "1140310500": {
+   "pt": "MOTOR DO VENTILADOR DA EVAPORADORA DC 310V",
+   "en": "INDOOR FAN MOTOR DC 310V",
+   "peso": 0.74,
+   "pn": "98180337387464",
+   "origem": "Importado"
+  },
+  "1140410500": {
+   "pt": "MOTOR DE OSCILAÇÃO 12V",
+   "en": "SWING MOTOR 12V",
+   "peso": 0.04,
+   "pn": "92838137325355",
+   "origem": "Importado"
+  },
+  "1130310500": {
+   "pt": "PLACA DE CONTROLE DA EVAPORADORA",
+   "en": "INDOOR CONTROL PCB ASSEMBLY",
+   "peso": 0.21,
+   "pn": "91943277259513",
+   "origem": "Importado"
+  },
+  "1100710500": {
+   "pt": "CAIXA PLÁSTICA DOS ELÉTRICOS",
+   "en": "MAIN CONTROL BOX HOUSING",
+   "peso": 0.15,
+   "pn": "91717109565807",
+   "origem": "Importado"
+  },
+  "1160210500": {
+   "pt": "EMBALAGEM DE PAPELÃO DA EVAPORADORA",
+   "en": "CARTON BOX INDOOR UNIT",
+   "peso": 0.95,
+   "pn": "94554637192477",
+   "origem": "Importado"
+  },
+  "1160510500": {
+   "pt": "CALÇO DE EPS DA EVAPORADORA",
+   "en": "EPS PACKING SET INDOOR UNIT",
+   "peso": 0.22,
+   "pn": "98567141276849",
+   "origem": "Importado"
+  },
+  "1110610500": {
+   "pt": "EVAPORADORA 9K",
+   "en": "EVAPORATOR COIL ASSEMBLY 9K",
+   "peso": 1.6,
+   "pn": "91591257397467",
+   "origem": "Importado"
+  },
+  "1100510500": {
+   "pt": "HÉLICE DA CONDENSADORA",
+   "en": "OUTDOOR AXIAL FAN BLADE",
+   "peso": 0.38,
+   "pn": "95105285625016",
+   "origem": "Importado"
+  },
+  "1100610500": {
+   "pt": "GRADE DE PROTEÇÃO DA HÉLICE",
+   "en": "FAN PROTECTIVE GRILLE",
+   "peso": 0.27,
+   "pn": "94374170291720",
+   "origem": "Importado"
+  },
+  "1140210500": {
+   "pt": "MOTOR DO VENTILADOR DA CONDENSADORA",
+   "en": "OUTDOOR FAN MOTOR",
+   "peso": 1.45,
+   "pn": "97089610785414",
+   "origem": "Importado"
+  },
+  "1150210500": {
+   "pt": "COBERTURA SUPERIOR DA CONDENSADORA",
+   "en": "OUTDOOR TOP COVER",
+   "peso": 0.82,
+   "pn": "93465760759809",
+   "origem": "Importado"
+  },
+  "1150310500": {
+   "pt": "LATERAL DIREITA DA CONDENSADORA",
+   "en": "SIDE PANEL RIGHT",
+   "peso": 0.66,
+   "pn": "92100041431672",
+   "origem": "Importado"
+  },
+  "1150410500": {
+   "pt": "TAMPA FRONTAL DA CONDENSADORA",
+   "en": "OUTDOOR FRONT PANEL",
+   "peso": 1.21,
+   "pn": "94176560835043",
+   "origem": "Importado"
+  },
+  "1150510500": {
+   "pt": "BANDEJA BASE DA CONDENSADORA",
+   "en": "BASE PAN ASSEMBLY",
+   "peso": 1.56,
+   "pn": "93985785832049",
+   "origem": "Importado"
+  },
+  "1150610500": {
+   "pt": "CAVALETE DO MOTOR DO VENTILADOR",
+   "en": "FAN MOTOR BRACKET",
+   "peso": 0.29,
+   "pn": "92102442774027",
+   "origem": "Importado"
+  },
+  "1150710500": {
+   "pt": "DIVISÓRIA DA CONDENSADORA",
+   "en": "PARTITION PLATE",
+   "peso": 0.34,
+   "pn": "91247415259704",
+   "origem": "Importado"
+  },
+  "1170110500": {
+   "pt": "REGISTRO DE SERVIÇO - LINHA DE GÁS 3/8",
+   "en": "SERVICE VALVE 3/8 GAS SIDE",
+   "peso": 0.21,
+   "pn": "98486705178010",
+   "origem": "Importado"
+  },
+  "1170210500": {
+   "pt": "REGISTRO DE SERVIÇO - LINHA DE LÍQUIDO 1/4",
+   "en": "SERVICE VALVE 1/4 LIQUID SIDE",
+   "peso": 0.14,
+   "pn": "93981595010212",
+   "origem": "Importado"
+  },
+  "1130310501": {
+   "pt": "PLACA DE CONTROLE DA CONDENSADORA",
+   "en": "OUTDOOR CONTROL PCB ASSEMBLY",
+   "peso": 0.33,
+   "pn": "98513535567914",
+   "origem": "Importado"
+  },
+  "1160210501": {
+   "pt": "EMBALAGEM DE PAPELÃO DA CONDENSADORA",
+   "en": "CARTON BOX OUTDOOR UNIT",
+   "peso": 1.35,
+   "pn": "91054289440769",
+   "origem": "Importado"
+  },
+  "1160510501": {
+   "pt": "CALÇO DE EPS DA CONDENSADORA",
+   "en": "EPS PACKING SET OUTDOOR UNIT",
+   "peso": 0.31,
+   "pn": "96335948978149",
+   "origem": "Importado"
+  },
+  "1110510500": {
+   "pt": "TROCADOR DE CALOR DA CONDENSADORA 9K",
+   "en": "CONDENSER COIL ASSEMBLY 9K",
+   "peso": 2.4,
+   "pn": "96769665941091",
+   "origem": "Importado"
+  },
+  "1140110500": {
+   "pt": "COMPRESSOR ROTATIVO 9K",
+   "en": "ROTARY COMPRESSOR 9K",
+   "peso": 7.5,
+   "pn": "94816108070202",
+   "origem": "Importado"
+  },
+  "2210210501": {
+   "pt": "MOCK-UP EXTERNO 12KCO",
+   "en": "ODU MOCK UP 12KCO",
+   "peso": null,
+   "pn": "92460414457818",
+   "origem": "Importado"
+  },
+  "2200210501": {
+   "pt": "MOCK-UP INTERNO 12KCO",
+   "en": "IDU MOCK UP 12KCO",
+   "peso": null,
+   "pn": "96182452922280",
+   "origem": "Importado"
+  },
+  "1110610501": {
+   "pt": "EVAPORADORA 12K",
+   "en": "EVAPORATOR COIL ASSEMBLY 12K",
+   "peso": 2.576,
+   "pn": "92914048664458",
+   "origem": "Importado"
+  },
+  "1110510501": {
+   "pt": "TROCADOR DE CALOR DA CONDENSADORA 12K",
+   "en": "CONDENSER COIL ASSEMBLY 12K",
+   "peso": 3.696,
+   "pn": "91344706306467",
+   "origem": "Importado"
+  },
+  "1140110501": {
+   "pt": "COMPRESSOR ROTATIVO 12K",
+   "en": "ROTARY COMPRESSOR 12K",
+   "peso": 10.752,
+   "pn": "95485798303950",
+   "origem": "Importado"
+  },
+  "2210310500": {
+   "pt": "MOCK-UP EXTERNO 18KCH",
+   "en": "ODU MOCK UP 18KCH",
+   "peso": null,
+   "pn": "91819123607247",
+   "origem": "Importado"
+  },
+  "2200310500": {
+   "pt": "MOCK-UP INTERNO 18KCH",
+   "en": "IDU MOCK UP 18KCH",
+   "peso": null,
+   "pn": "97210663366967",
+   "origem": "Importado"
+  },
+  "1110610502": {
+   "pt": "EVAPORADORA 18K",
+   "en": "EVAPORATOR COIL ASSEMBLY 18K",
+   "peso": 3.72,
+   "pn": "98387106019073",
+   "origem": "Importado"
+  },
+  "1110510502": {
+   "pt": "TROCADOR DE CALOR DA CONDENSADORA 18K",
+   "en": "CONDENSER COIL ASSEMBLY 18K",
+   "peso": 5.208,
+   "pn": "97739270793802",
+   "origem": "Importado"
+  },
+  "1140110502": {
+   "pt": "COMPRESSOR ROTATIVO 18K",
+   "en": "ROTARY COMPRESSOR 18K",
+   "peso": 14.508,
+   "pn": "93531838159449",
+   "origem": "Importado"
+  },
+  "2210410501": {
+   "pt": "MOCK-UP EXTERNO 24KCO",
+   "en": "ODU MOCK UP 24KCO",
+   "peso": null,
+   "pn": "97269362670311",
+   "origem": "Importado"
+  },
+  "2200410501": {
+   "pt": "MOCK-UP INTERNO 24KCO",
+   "en": "IDU MOCK UP 24KCO",
+   "peso": null,
+   "pn": "97610947564046",
+   "origem": "Importado"
+  },
+  "1110610503": {
+   "pt": "EVAPORADORA 24K",
+   "en": "EVAPORATOR COIL ASSEMBLY 24K",
+   "peso": 5.032,
+   "pn": "96326130256485",
+   "origem": "Importado"
+  },
+  "1110510503": {
+   "pt": "TROCADOR DE CALOR DA CONDENSADORA 24K",
+   "en": "CONDENSER COIL ASSEMBLY 24K",
+   "peso": 6.936,
+   "pn": "94301392171511",
+   "origem": "Importado"
+  },
+  "1140110503": {
+   "pt": "COMPRESSOR ROTATIVO 24K",
+   "en": "ROTARY COMPRESSOR 24K",
+   "peso": 18.768,
+   "pn": "96002651109949",
+   "origem": "Importado"
+  },
+  "2210510500": {
+   "pt": "MOCK-UP EXTERNO 30KCH",
+   "en": "ODU MOCK UP 30KCH",
+   "peso": null,
+   "pn": "93356193063797",
+   "origem": "Importado"
+  },
+  "2200510500": {
+   "pt": "MOCK-UP INTERNO 30KCH",
+   "en": "IDU MOCK UP 30KCH",
+   "peso": null,
+   "pn": "91052918606373",
+   "origem": "Importado"
+  },
+  "1110610504": {
+   "pt": "EVAPORADORA 30K",
+   "en": "EVAPORATOR COIL ASSEMBLY 30K",
+   "peso": 6.512,
+   "pn": "92473860129554",
+   "origem": "Importado"
+  },
+  "1110510504": {
+   "pt": "TROCADOR DE CALOR DA CONDENSADORA 30K",
+   "en": "CONDENSER COIL ASSEMBLY 30K",
+   "peso": 8.88,
+   "pn": "91136819908628",
+   "origem": "Importado"
+  },
+  "1140110504": {
+   "pt": "COMPRESSOR ROTATIVO 30K",
+   "en": "ROTARY COMPRESSOR 30K",
+   "peso": 23.532,
+   "pn": "97944925424542",
+   "origem": "Importado"
+  }
+ },
+ "modelos": {
+  "9KCH": [
+   {
+    "cod": "2210110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93533269093555",
+    "fab": "ODU MOCK UP 9KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "2200110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91845268312385",
+    "fab": "IDU MOCK UP 9KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "1150110500",
+    "und": "ODU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110500",
+    "und": "IDU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110501",
+    "und": "ODU",
+    "qtd": 6,
+    "pn": "93297102822512",
+    "fab": "HEX FLANGE TAPPING SCREW ST4.8X16",
+    "mock": "NÃO",
+    "peso": 0.0033
+   },
+   {
+    "cod": "1150110502",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "94937045052855",
+    "fab": "FLANGE NUT M8 ZINC PLATED",
+    "mock": "NÃO",
+    "peso": 0.0045
+   },
+   {
+    "cod": "1120110500",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110500",
+    "und": "IDU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110501",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "95292474116677",
+    "fab": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+    "mock": "NÃO",
+    "peso": 0.0008
+   },
+   {
+    "cod": "1130110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94731976863353",
+    "fab": "NTC TEMPERATURE PROBE 10K PIPE",
+    "mock": "NÃO",
+    "peso": 0.028
+   },
+   {
+    "cod": "1130110501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97140831600869",
+    "fab": "NTC TEMPERATURE PROBE 10K ROOM",
+    "mock": "NÃO",
+    "peso": 0.021
+   },
+   {
+    "cod": "1130710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97179375418820",
+    "fab": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+    "mock": "NÃO",
+    "peso": 0.071
+   },
+   {
+    "cod": "1900110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91208723355251",
+    "fab": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+    "mock": "NÃO",
+    "peso": 0.0035
+   },
+   {
+    "cod": "1900110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94779044351292",
+    "fab": "BRAZING ROD SILVER 2% 2.0X500",
+    "mock": "NÃO",
+    "peso": 0.0006
+   },
+   {
+    "cod": "1110710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93121951072463",
+    "fab": "4-WAY VALVE BODY STV-10 230V",
+    "mock": "NÃO",
+    "peso": 0.108
+   },
+   {
+    "cod": "1130210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93389762711348",
+    "fab": "4-WAY VALVE SOLENOID COIL 230V",
+    "mock": "NÃO",
+    "peso": 0.101
+   },
+   {
+    "cod": "1110410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97046962420705",
+    "fab": "COMPRESSOR POWER HARNESS 3P",
+    "mock": "NÃO",
+    "peso": 0.061
+   },
+   {
+    "cod": "1120210500",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "98862225633571",
+    "fab": "COMPRESSOR RUBBER DAMPER",
+    "mock": "NÃO",
+    "peso": 0.012
+   },
+   {
+    "cod": "1160410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95833440271762",
+    "fab": "PE PACKING BAG INDOOR UNIT",
+    "mock": "NÃO",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160100500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96112133290599",
+    "fab": "INSTALLATION MANUAL PT/ES",
+    "mock": "",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160300500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98066284809787",
+    "fab": "PRODUCT RATING LABEL",
+    "mock": "",
+    "peso": 0.002
+   },
+   {
+    "cod": "1100110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92027344436648",
+    "fab": "INDOOR CASING",
+    "mock": "SIM",
+    "peso": 0.92
+   },
+   {
+    "cod": "1100210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91346197705044",
+    "fab": "INDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 0.64
+   },
+   {
+    "cod": "1100310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94577057575221",
+    "fab": "HORIZONTAL LOUVER",
+    "mock": "SIM",
+    "peso": 0.18
+   },
+   {
+    "cod": "1100410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95947004916124",
+    "fab": "CROSS FLOW FAN WHEEL",
+    "mock": "SIM",
+    "peso": 0.31
+   },
+   {
+    "cod": "1100910500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "93921124840187",
+    "fab": "AIR FILTER MESH PAIR",
+    "mock": "SIM",
+    "peso": 0.06
+   },
+   {
+    "cod": "1140310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98180337387464",
+    "fab": "INDOOR FAN MOTOR DC 310V",
+    "mock": "SIM",
+    "peso": 0.74
+   },
+   {
+    "cod": "1140410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92838137325355",
+    "fab": "SWING MOTOR 12V",
+    "mock": "SIM",
+    "peso": 0.04
+   },
+   {
+    "cod": "1130310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91943277259513",
+    "fab": "INDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.21
+   },
+   {
+    "cod": "1100710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91717109565807",
+    "fab": "MAIN CONTROL BOX HOUSING",
+    "mock": "SIM",
+    "peso": 0.15
+   },
+   {
+    "cod": "1160210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94554637192477",
+    "fab": "CARTON BOX INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.95
+   },
+   {
+    "cod": "1160510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98567141276849",
+    "fab": "EPS PACKING SET INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.22
+   },
+   {
+    "cod": "1110610500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91591257397467",
+    "fab": "EVAPORATOR COIL ASSEMBLY 9K",
+    "mock": "SIM",
+    "peso": 1.6
+   },
+   {
+    "cod": "1100510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95105285625016",
+    "fab": "OUTDOOR AXIAL FAN BLADE",
+    "mock": "SIM",
+    "peso": 0.38
+   },
+   {
+    "cod": "1100610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94374170291720",
+    "fab": "FAN PROTECTIVE GRILLE",
+    "mock": "SIM",
+    "peso": 0.27
+   },
+   {
+    "cod": "1140210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97089610785414",
+    "fab": "OUTDOOR FAN MOTOR",
+    "mock": "SIM",
+    "peso": 1.45
+   },
+   {
+    "cod": "1150210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93465760759809",
+    "fab": "OUTDOOR TOP COVER",
+    "mock": "SIM",
+    "peso": 0.82
+   },
+   {
+    "cod": "1150310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92100041431672",
+    "fab": "SIDE PANEL RIGHT",
+    "mock": "SIM",
+    "peso": 0.66
+   },
+   {
+    "cod": "1150410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94176560835043",
+    "fab": "OUTDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 1.21
+   },
+   {
+    "cod": "1150510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93985785832049",
+    "fab": "BASE PAN ASSEMBLY",
+    "mock": "SIM",
+    "peso": 1.56
+   },
+   {
+    "cod": "1150610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92102442774027",
+    "fab": "FAN MOTOR BRACKET",
+    "mock": "SIM",
+    "peso": 0.29
+   },
+   {
+    "cod": "1150710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91247415259704",
+    "fab": "PARTITION PLATE",
+    "mock": "SIM",
+    "peso": 0.34
+   },
+   {
+    "cod": "1170110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98486705178010",
+    "fab": "SERVICE VALVE 3/8 GAS SIDE",
+    "mock": "SIM",
+    "peso": 0.21
+   },
+   {
+    "cod": "1170210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93981595010212",
+    "fab": "SERVICE VALVE 1/4 LIQUID SIDE",
+    "mock": "SIM",
+    "peso": 0.14
+   },
+   {
+    "cod": "1130310501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98513535567914",
+    "fab": "OUTDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.33
+   },
+   {
+    "cod": "1160210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91054289440769",
+    "fab": "CARTON BOX OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.35
+   },
+   {
+    "cod": "1160510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96335948978149",
+    "fab": "EPS PACKING SET OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.31
+   },
+   {
+    "cod": "1110510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96769665941091",
+    "fab": "CONDENSER COIL ASSEMBLY 9K",
+    "mock": "SIM",
+    "peso": 2.4
+   },
+   {
+    "cod": "1140110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94816108070202",
+    "fab": "ROTARY COMPRESSOR 9K",
+    "mock": "SIM",
+    "peso": 7.5
+   }
+  ],
+  "12KCO": [
+   {
+    "cod": "2210210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92460414457818",
+    "fab": "ODU MOCK UP 12KCO",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "2200210501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96182452922280",
+    "fab": "IDU MOCK UP 12KCO",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "1150110500",
+    "und": "ODU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110500",
+    "und": "IDU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110501",
+    "und": "ODU",
+    "qtd": 6,
+    "pn": "93297102822512",
+    "fab": "HEX FLANGE TAPPING SCREW ST4.8X16",
+    "mock": "NÃO",
+    "peso": 0.0033
+   },
+   {
+    "cod": "1150110502",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "94937045052855",
+    "fab": "FLANGE NUT M8 ZINC PLATED",
+    "mock": "NÃO",
+    "peso": 0.0045
+   },
+   {
+    "cod": "1120110500",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110500",
+    "und": "IDU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110501",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "95292474116677",
+    "fab": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+    "mock": "NÃO",
+    "peso": 0.0008
+   },
+   {
+    "cod": "1130110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94731976863353",
+    "fab": "NTC TEMPERATURE PROBE 10K PIPE",
+    "mock": "NÃO",
+    "peso": 0.028
+   },
+   {
+    "cod": "1130110501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97140831600869",
+    "fab": "NTC TEMPERATURE PROBE 10K ROOM",
+    "mock": "NÃO",
+    "peso": 0.021
+   },
+   {
+    "cod": "1130410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94467365326808",
+    "fab": "SMART CONTROL MODULE WLM-2",
+    "mock": "NÃO",
+    "peso": 0.0095
+   },
+   {
+    "cod": "1130710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97179375418820",
+    "fab": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+    "mock": "NÃO",
+    "peso": 0.071
+   },
+   {
+    "cod": "1900110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91208723355251",
+    "fab": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+    "mock": "NÃO",
+    "peso": 0.0035
+   },
+   {
+    "cod": "1900110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94779044351292",
+    "fab": "BRAZING ROD SILVER 2% 2.0X500",
+    "mock": "NÃO",
+    "peso": 0.0006
+   },
+   {
+    "cod": "1110410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97046962420705",
+    "fab": "COMPRESSOR POWER HARNESS 3P",
+    "mock": "NÃO",
+    "peso": 0.061
+   },
+   {
+    "cod": "1120210500",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "98862225633571",
+    "fab": "COMPRESSOR RUBBER DAMPER",
+    "mock": "NÃO",
+    "peso": 0.012
+   },
+   {
+    "cod": "1160410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95833440271762",
+    "fab": "PE PACKING BAG INDOOR UNIT",
+    "mock": "NÃO",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160100500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96112133290599",
+    "fab": "INSTALLATION MANUAL PT/ES",
+    "mock": "",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160300500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98066284809787",
+    "fab": "PRODUCT RATING LABEL",
+    "mock": "",
+    "peso": 0.002
+   },
+   {
+    "cod": "1100110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92027344436648",
+    "fab": "INDOOR CASING",
+    "mock": "SIM",
+    "peso": 1.0304
+   },
+   {
+    "cod": "1100210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91346197705044",
+    "fab": "INDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 0.7168
+   },
+   {
+    "cod": "1100310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94577057575221",
+    "fab": "HORIZONTAL LOUVER",
+    "mock": "SIM",
+    "peso": 0.2016
+   },
+   {
+    "cod": "1100410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95947004916124",
+    "fab": "CROSS FLOW FAN WHEEL",
+    "mock": "SIM",
+    "peso": 0.3472
+   },
+   {
+    "cod": "1100910500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "93921124840187",
+    "fab": "AIR FILTER MESH PAIR",
+    "mock": "SIM",
+    "peso": 0.0672
+   },
+   {
+    "cod": "1140310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98180337387464",
+    "fab": "INDOOR FAN MOTOR DC 310V",
+    "mock": "SIM",
+    "peso": 0.8288
+   },
+   {
+    "cod": "1140410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92838137325355",
+    "fab": "SWING MOTOR 12V",
+    "mock": "SIM",
+    "peso": 0.0448
+   },
+   {
+    "cod": "1130310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91943277259513",
+    "fab": "INDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.2352
+   },
+   {
+    "cod": "1100710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91717109565807",
+    "fab": "MAIN CONTROL BOX HOUSING",
+    "mock": "SIM",
+    "peso": 0.168
+   },
+   {
+    "cod": "1160210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94554637192477",
+    "fab": "CARTON BOX INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.064
+   },
+   {
+    "cod": "1160510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98567141276849",
+    "fab": "EPS PACKING SET INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.2464
+   },
+   {
+    "cod": "1110610501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92914048664458",
+    "fab": "EVAPORATOR COIL ASSEMBLY 12K",
+    "mock": "SIM",
+    "peso": 2.576
+   },
+   {
+    "cod": "1100510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95105285625016",
+    "fab": "OUTDOOR AXIAL FAN BLADE",
+    "mock": "SIM",
+    "peso": 0.52
+   },
+   {
+    "cod": "1100610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94374170291720",
+    "fab": "FAN PROTECTIVE GRILLE",
+    "mock": "SIM",
+    "peso": 0.3024
+   },
+   {
+    "cod": "1140210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97089610785414",
+    "fab": "OUTDOOR FAN MOTOR",
+    "mock": "SIM",
+    "peso": 1.624
+   },
+   {
+    "cod": "1150210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93465760759809",
+    "fab": "OUTDOOR TOP COVER",
+    "mock": "SIM",
+    "peso": 0.9184
+   },
+   {
+    "cod": "1150310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92100041431672",
+    "fab": "SIDE PANEL RIGHT",
+    "mock": "SIM",
+    "peso": 0.7392
+   },
+   {
+    "cod": "1150410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94176560835043",
+    "fab": "OUTDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 1.3552
+   },
+   {
+    "cod": "1150510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93985785832049",
+    "fab": "BASE PAN ASSEMBLY",
+    "mock": "SIM",
+    "peso": 1.7472
+   },
+   {
+    "cod": "1150610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92102442774027",
+    "fab": "FAN MOTOR BRACKET",
+    "mock": "SIM",
+    "peso": 0.3248
+   },
+   {
+    "cod": "1150710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91247415259704",
+    "fab": "PARTITION PLATE",
+    "mock": "SIM",
+    "peso": 0.3808
+   },
+   {
+    "cod": "1170110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98486705178010",
+    "fab": "SERVICE VALVE 3/8 GAS SIDE",
+    "mock": "SIM",
+    "peso": 0.2352
+   },
+   {
+    "cod": "1170210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93981595010212",
+    "fab": "SERVICE VALVE 1/4 LIQUID SIDE",
+    "mock": "SIM",
+    "peso": 0.1568
+   },
+   {
+    "cod": "1130310501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98513535567914",
+    "fab": "OUTDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.3696
+   },
+   {
+    "cod": "1160210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91054289440769",
+    "fab": "CARTON BOX OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.512
+   },
+   {
+    "cod": "1160510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96335948978149",
+    "fab": "EPS PACKING SET OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.3472
+   },
+   {
+    "cod": "1110510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91344706306467",
+    "fab": "CONDENSER COIL ASSEMBLY 12K",
+    "mock": "SIM",
+    "peso": 3.696
+   },
+   {
+    "cod": "1140110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95485798303950",
+    "fab": "ROTARY COMPRESSOR 12K",
+    "mock": "SIM",
+    "peso": 10.752
+   }
+  ],
+  "18KCH": [
+   {
+    "cod": "2210310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91819123607247",
+    "fab": "ODU MOCK UP 18KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "2200310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97210663366967",
+    "fab": "IDU MOCK UP 18KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "1150110500",
+    "und": "ODU",
+    "qtd": 5,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110500",
+    "und": "IDU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110501",
+    "und": "ODU",
+    "qtd": 6,
+    "pn": "93297102822512",
+    "fab": "HEX FLANGE TAPPING SCREW ST4.8X16",
+    "mock": "NÃO",
+    "peso": 0.0033
+   },
+   {
+    "cod": "1150110502",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "94937045052855",
+    "fab": "FLANGE NUT M8 ZINC PLATED",
+    "mock": "NÃO",
+    "peso": 0.0045
+   },
+   {
+    "cod": "1120110500",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110500",
+    "und": "IDU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110501",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "95292474116677",
+    "fab": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+    "mock": "NÃO",
+    "peso": 0.0008
+   },
+   {
+    "cod": "1130110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94731976863353",
+    "fab": "NTC TEMPERATURE PROBE 10K PIPE",
+    "mock": "NÃO",
+    "peso": 0.028
+   },
+   {
+    "cod": "1130110501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97140831600869",
+    "fab": "NTC TEMPERATURE PROBE 10K ROOM",
+    "mock": "NÃO",
+    "peso": 0.021
+   },
+   {
+    "cod": "1130410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94467365326808",
+    "fab": "SMART CONTROL MODULE WLM-2",
+    "mock": "NÃO",
+    "peso": 0.0095
+   },
+   {
+    "cod": "1130710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97179375418820",
+    "fab": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+    "mock": "NÃO",
+    "peso": 0.071
+   },
+   {
+    "cod": "1900110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91208723355251",
+    "fab": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+    "mock": "NÃO",
+    "peso": 0.0035
+   },
+   {
+    "cod": "1900110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94779044351292",
+    "fab": "BRAZING ROD SILVER 2% 2.0X500",
+    "mock": "NÃO",
+    "peso": 0.0006
+   },
+   {
+    "cod": "1110710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93121951072463",
+    "fab": "4-WAY VALVE BODY STV-10 230V",
+    "mock": "NÃO",
+    "peso": 0.108
+   },
+   {
+    "cod": "1130210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93389762711348",
+    "fab": "4-WAY VALVE SOLENOID COIL 230V",
+    "mock": "NÃO",
+    "peso": 0.101
+   },
+   {
+    "cod": "1110410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97046962420705",
+    "fab": "COMPRESSOR POWER HARNESS 3P",
+    "mock": "NÃO",
+    "peso": 0.061
+   },
+   {
+    "cod": "1160410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95833440271762",
+    "fab": "PE PACKING BAG INDOOR UNIT",
+    "mock": "NÃO",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160100500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96112133290599",
+    "fab": "INSTALLATION MANUAL PT/ES",
+    "mock": "",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160300500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98066284809787",
+    "fab": "PRODUCT RATING LABEL",
+    "mock": "",
+    "peso": 0.002
+   },
+   {
+    "cod": "1100110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92027344436648",
+    "fab": "INDOOR CASING",
+    "mock": "SIM",
+    "peso": 1.1408
+   },
+   {
+    "cod": "1100210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91346197705044",
+    "fab": "INDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 0.7936
+   },
+   {
+    "cod": "1100310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94577057575221",
+    "fab": "HORIZONTAL LOUVER",
+    "mock": "SIM",
+    "peso": 0.2232
+   },
+   {
+    "cod": "1100410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95947004916124",
+    "fab": "CROSS FLOW FAN WHEEL",
+    "mock": "SIM",
+    "peso": 0.3844
+   },
+   {
+    "cod": "1100910500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "93921124840187",
+    "fab": "AIR FILTER MESH PAIR",
+    "mock": "SIM",
+    "peso": 0.0744
+   },
+   {
+    "cod": "1140310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98180337387464",
+    "fab": "INDOOR FAN MOTOR DC 310V",
+    "mock": "SIM",
+    "peso": 0.95
+   },
+   {
+    "cod": "1140410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92838137325355",
+    "fab": "SWING MOTOR 12V",
+    "mock": "SIM",
+    "peso": 0.0496
+   },
+   {
+    "cod": "1130310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91943277259513",
+    "fab": "INDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.2604
+   },
+   {
+    "cod": "1100710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91717109565807",
+    "fab": "MAIN CONTROL BOX HOUSING",
+    "mock": "SIM",
+    "peso": 0.186
+   },
+   {
+    "cod": "1160210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94554637192477",
+    "fab": "CARTON BOX INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.178
+   },
+   {
+    "cod": "1160510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98567141276849",
+    "fab": "EPS PACKING SET INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.2728
+   },
+   {
+    "cod": "1110610502",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98387106019073",
+    "fab": "EVAPORATOR COIL ASSEMBLY 18K",
+    "mock": "SIM",
+    "peso": 3.72
+   },
+   {
+    "cod": "1100510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95105285625016",
+    "fab": "OUTDOOR AXIAL FAN BLADE",
+    "mock": "SIM",
+    "peso": 0.4712
+   },
+   {
+    "cod": "1100610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94374170291720",
+    "fab": "FAN PROTECTIVE GRILLE",
+    "mock": "SIM",
+    "peso": 0.3348
+   },
+   {
+    "cod": "1140210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97089610785414",
+    "fab": "OUTDOOR FAN MOTOR",
+    "mock": "SIM",
+    "peso": 1.798
+   },
+   {
+    "cod": "1150210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93465760759809",
+    "fab": "OUTDOOR TOP COVER",
+    "mock": "SIM",
+    "peso": 1.0168
+   },
+   {
+    "cod": "1150310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92100041431672",
+    "fab": "SIDE PANEL RIGHT",
+    "mock": "SIM",
+    "peso": 0.8184
+   },
+   {
+    "cod": "1150410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94176560835043",
+    "fab": "OUTDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 1.5004
+   },
+   {
+    "cod": "1150510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93985785832049",
+    "fab": "BASE PAN ASSEMBLY",
+    "mock": "SIM",
+    "peso": 1.9344
+   },
+   {
+    "cod": "1150610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92102442774027",
+    "fab": "FAN MOTOR BRACKET",
+    "mock": "SIM",
+    "peso": 0.3596
+   },
+   {
+    "cod": "1150710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91247415259704",
+    "fab": "PARTITION PLATE",
+    "mock": "SIM",
+    "peso": 0.4216
+   },
+   {
+    "cod": "1170110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98486705178010",
+    "fab": "SERVICE VALVE 3/8 GAS SIDE",
+    "mock": "SIM",
+    "peso": 0.2604
+   },
+   {
+    "cod": "1170210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93981595010212",
+    "fab": "SERVICE VALVE 1/4 LIQUID SIDE",
+    "mock": "SIM",
+    "peso": 0.1736
+   },
+   {
+    "cod": "1130310501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98513535567914",
+    "fab": "OUTDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.4092
+   },
+   {
+    "cod": "1160210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91054289440769",
+    "fab": "CARTON BOX OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.674
+   },
+   {
+    "cod": "1160510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96335948978149",
+    "fab": "EPS PACKING SET OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.3844
+   },
+   {
+    "cod": "1110510502",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97739270793802",
+    "fab": "CONDENSER COIL ASSEMBLY 18K",
+    "mock": "SIM",
+    "peso": 5.208
+   },
+   {
+    "cod": "1140110502",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93531838159449",
+    "fab": "ROTARY COMPRESSOR 18K",
+    "mock": "SIM",
+    "peso": 14.508
+   }
+  ],
+  "24KCO": [
+   {
+    "cod": "2210410501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97269362670311",
+    "fab": "ODU MOCK UP 24KCO",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "2200410501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97610947564046",
+    "fab": "IDU MOCK UP 24KCO",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "1150110500",
+    "und": "ODU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110500",
+    "und": "IDU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110501",
+    "und": "ODU",
+    "qtd": 6,
+    "pn": "93297102822512",
+    "fab": "HEX FLANGE TAPPING SCREW ST4.8X16",
+    "mock": "NÃO",
+    "peso": 0.0033
+   },
+   {
+    "cod": "1150110502",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "94937045052855",
+    "fab": "FLANGE NUT M8 ZINC PLATED",
+    "mock": "NÃO",
+    "peso": 0.0045
+   },
+   {
+    "cod": "1120110501",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "95292474116677",
+    "fab": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+    "mock": "NÃO",
+    "peso": 0.0008
+   },
+   {
+    "cod": "1130110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94731976863353",
+    "fab": "NTC TEMPERATURE PROBE 10K PIPE",
+    "mock": "NÃO",
+    "peso": 0.028
+   },
+   {
+    "cod": "1130110501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97140831600869",
+    "fab": "NTC TEMPERATURE PROBE 10K ROOM",
+    "mock": "NÃO",
+    "peso": 0.021
+   },
+   {
+    "cod": "1130410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94467365326808",
+    "fab": "SMART CONTROL MODULE WLM-2",
+    "mock": "NÃO",
+    "peso": 0.0095
+   },
+   {
+    "cod": "1130710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97179375418820",
+    "fab": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+    "mock": "NÃO",
+    "peso": 0.071
+   },
+   {
+    "cod": "1900110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91208723355251",
+    "fab": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+    "mock": "NÃO",
+    "peso": 0.0035
+   },
+   {
+    "cod": "1900110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94779044351292",
+    "fab": "BRAZING ROD SILVER 2% 2.0X500",
+    "mock": "NÃO",
+    "peso": 0.0006
+   },
+   {
+    "cod": "1110410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97046962420705",
+    "fab": "COMPRESSOR POWER HARNESS 3P",
+    "mock": "NÃO",
+    "peso": 0.061
+   },
+   {
+    "cod": "1120210500",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "98862225633571",
+    "fab": "COMPRESSOR RUBBER DAMPER",
+    "mock": "NÃO",
+    "peso": 0.012
+   },
+   {
+    "cod": "1160410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95833440271762",
+    "fab": "PE PACKING BAG INDOOR UNIT",
+    "mock": "NÃO",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160100500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96112133290599",
+    "fab": "INSTALLATION MANUAL PT/ES",
+    "mock": "",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160300500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98066284809787",
+    "fab": "PRODUCT RATING LABEL",
+    "mock": "",
+    "peso": 0.002
+   },
+   {
+    "cod": "1100110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92027344436648",
+    "fab": "INDOOR CASING",
+    "mock": "SIM",
+    "peso": 1.2512
+   },
+   {
+    "cod": "1100210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91346197705044",
+    "fab": "INDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 0.8704
+   },
+   {
+    "cod": "1100310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94577057575221",
+    "fab": "HORIZONTAL LOUVER",
+    "mock": "SIM",
+    "peso": 0.2448
+   },
+   {
+    "cod": "1100410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95947004916124",
+    "fab": "CROSS FLOW FAN WHEEL",
+    "mock": "SIM",
+    "peso": 0.4216
+   },
+   {
+    "cod": "1100910500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "93921124840187",
+    "fab": "AIR FILTER MESH PAIR",
+    "mock": "SIM",
+    "peso": 0.0816
+   },
+   {
+    "cod": "1140310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98180337387464",
+    "fab": "INDOOR FAN MOTOR DC 310V",
+    "mock": "SIM",
+    "peso": 1.0064
+   },
+   {
+    "cod": "1140410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92838137325355",
+    "fab": "SWING MOTOR 12V",
+    "mock": "SIM",
+    "peso": 0.0544
+   },
+   {
+    "cod": "1130310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91943277259513",
+    "fab": "INDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.2856
+   },
+   {
+    "cod": "1100710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91717109565807",
+    "fab": "MAIN CONTROL BOX HOUSING",
+    "mock": "SIM",
+    "peso": 0.204
+   },
+   {
+    "cod": "1160210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94554637192477",
+    "fab": "CARTON BOX INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.292
+   },
+   {
+    "cod": "1160510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98567141276849",
+    "fab": "EPS PACKING SET INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.2992
+   },
+   {
+    "cod": "1110610503",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96326130256485",
+    "fab": "EVAPORATOR COIL ASSEMBLY 24K",
+    "mock": "SIM",
+    "peso": 5.032
+   },
+   {
+    "cod": "1100510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95105285625016",
+    "fab": "OUTDOOR AXIAL FAN BLADE",
+    "mock": "SIM",
+    "peso": 0.5168
+   },
+   {
+    "cod": "1100610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94374170291720",
+    "fab": "FAN PROTECTIVE GRILLE",
+    "mock": "SIM",
+    "peso": 0.3672
+   },
+   {
+    "cod": "1140210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97089610785414",
+    "fab": "OUTDOOR FAN MOTOR",
+    "mock": "SIM",
+    "peso": 1.972
+   },
+   {
+    "cod": "1150210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93465760759809",
+    "fab": "OUTDOOR TOP COVER",
+    "mock": "SIM",
+    "peso": 1.1152
+   },
+   {
+    "cod": "1150310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92100041431672",
+    "fab": "SIDE PANEL RIGHT",
+    "mock": "SIM",
+    "peso": 0.8976
+   },
+   {
+    "cod": "1150410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94176560835043",
+    "fab": "OUTDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 1.6456
+   },
+   {
+    "cod": "1150510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93985785832049",
+    "fab": "BASE PAN ASSEMBLY",
+    "mock": "SIM",
+    "peso": 2.1216
+   },
+   {
+    "cod": "1150610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92102442774027",
+    "fab": "FAN MOTOR BRACKET",
+    "mock": "SIM",
+    "peso": 0.3944
+   },
+   {
+    "cod": "1150710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91247415259704",
+    "fab": "PARTITION PLATE",
+    "mock": "SIM",
+    "peso": 0.4624
+   },
+   {
+    "cod": "1170110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98486705178010",
+    "fab": "SERVICE VALVE 3/8 GAS SIDE",
+    "mock": "SIM",
+    "peso": 0.2856
+   },
+   {
+    "cod": "1170210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93981595010212",
+    "fab": "SERVICE VALVE 1/4 LIQUID SIDE",
+    "mock": "SIM",
+    "peso": 0.1904
+   },
+   {
+    "cod": "1130310501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98513535567914",
+    "fab": "OUTDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.4488
+   },
+   {
+    "cod": "1160210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91054289440769",
+    "fab": "CARTON BOX OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.836
+   },
+   {
+    "cod": "1160510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96335948978149",
+    "fab": "EPS PACKING SET OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.4216
+   },
+   {
+    "cod": "1110510503",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94301392171511",
+    "fab": "CONDENSER COIL ASSEMBLY 24K",
+    "mock": "SIM",
+    "peso": 6.936
+   },
+   {
+    "cod": "1140110503",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96002651109949",
+    "fab": "ROTARY COMPRESSOR 24K",
+    "mock": "SIM",
+    "peso": 18.768
+   }
+  ],
+  "30KCH": [
+   {
+    "cod": "2210510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93356193063797",
+    "fab": "ODU MOCK UP 30KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "2200510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91052918606373",
+    "fab": "IDU MOCK UP 30KCH",
+    "mock": "SIM",
+    "peso": null
+   },
+   {
+    "cod": "1150110500",
+    "und": "ODU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110500",
+    "und": "IDU",
+    "qtd": 4,
+    "pn": "97209665428707",
+    "fab": "SELF-TAPPING SCREW PAN HEAD ST4.2X12",
+    "mock": "NÃO",
+    "peso": 0.0014
+   },
+   {
+    "cod": "1150110501",
+    "und": "ODU",
+    "qtd": 4,
+    "pn": "93297102822512",
+    "fab": "HEX FLANGE TAPPING SCREW ST4.8X16",
+    "mock": "NÃO",
+    "peso": 0.0033
+   },
+   {
+    "cod": "1150110502",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "94937045052855",
+    "fab": "FLANGE NUT M8 ZINC PLATED",
+    "mock": "NÃO",
+    "peso": 0.0045
+   },
+   {
+    "cod": "1120110500",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110500",
+    "und": "IDU",
+    "qtd": 2,
+    "pn": "97654259874717",
+    "fab": "NYLON CABLE TIE 3.6X160 BLACK",
+    "mock": "NÃO",
+    "peso": 0.0007
+   },
+   {
+    "cod": "1120110501",
+    "und": "ODU",
+    "qtd": 2,
+    "pn": "95292474116677",
+    "fab": "NYLON CABLE TIE HEAT RESISTANT 4.8X150",
+    "mock": "NÃO",
+    "peso": 0.0008
+   },
+   {
+    "cod": "1130110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94731976863353",
+    "fab": "NTC TEMPERATURE PROBE 10K PIPE",
+    "mock": "NÃO",
+    "peso": 0.028
+   },
+   {
+    "cod": "1130110501",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97140831600869",
+    "fab": "NTC TEMPERATURE PROBE 10K ROOM",
+    "mock": "NÃO",
+    "peso": 0.021
+   },
+   {
+    "cod": "1130410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94467365326808",
+    "fab": "SMART CONTROL MODULE WLM-2",
+    "mock": "NÃO",
+    "peso": 0.0095
+   },
+   {
+    "cod": "1130710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "97179375418820",
+    "fab": "REMOTE CONTROLLER RC-Z7 WITHOUT BATTERY",
+    "mock": "NÃO",
+    "peso": 0.071
+   },
+   {
+    "cod": "1900110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91208723355251",
+    "fab": "BRAZING ROD COPPER-PHOSPHOR 2.5X500",
+    "mock": "NÃO",
+    "peso": 0.0035
+   },
+   {
+    "cod": "1900110501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94779044351292",
+    "fab": "BRAZING ROD SILVER 2% 2.0X500",
+    "mock": "NÃO",
+    "peso": 0.0006
+   },
+   {
+    "cod": "1110710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93121951072463",
+    "fab": "4-WAY VALVE BODY STV-10 230V",
+    "mock": "NÃO",
+    "peso": 0.108
+   },
+   {
+    "cod": "1130210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93389762711348",
+    "fab": "4-WAY VALVE SOLENOID COIL 230V",
+    "mock": "NÃO",
+    "peso": 0.101
+   },
+   {
+    "cod": "1110410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97046962420705",
+    "fab": "COMPRESSOR POWER HARNESS 3P",
+    "mock": "NÃO",
+    "peso": 0.061
+   },
+   {
+    "cod": "1120210500",
+    "und": "ODU",
+    "qtd": 3,
+    "pn": "98862225633571",
+    "fab": "COMPRESSOR RUBBER DAMPER",
+    "mock": "NÃO",
+    "peso": 0.012
+   },
+   {
+    "cod": "1160410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95833440271762",
+    "fab": "PE PACKING BAG INDOOR UNIT",
+    "mock": "NÃO",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160100500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "96112133290599",
+    "fab": "INSTALLATION MANUAL PT/ES",
+    "mock": "",
+    "peso": 0.045
+   },
+   {
+    "cod": "1160300500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98066284809787",
+    "fab": "PRODUCT RATING LABEL",
+    "mock": "",
+    "peso": 0.002
+   },
+   {
+    "cod": "1100110500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92027344436648",
+    "fab": "INDOOR CASING",
+    "mock": "SIM",
+    "peso": 1.3616
+   },
+   {
+    "cod": "1100210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91346197705044",
+    "fab": "INDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 0.9472
+   },
+   {
+    "cod": "1100310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94577057575221",
+    "fab": "HORIZONTAL LOUVER",
+    "mock": "SIM",
+    "peso": 0.2664
+   },
+   {
+    "cod": "1100410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "95947004916124",
+    "fab": "CROSS FLOW FAN WHEEL",
+    "mock": "SIM",
+    "peso": 0.4588
+   },
+   {
+    "cod": "1100910500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "93921124840187",
+    "fab": "AIR FILTER MESH PAIR",
+    "mock": "SIM",
+    "peso": 0.0888
+   },
+   {
+    "cod": "1140310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98180337387464",
+    "fab": "INDOOR FAN MOTOR DC 310V",
+    "mock": "SIM",
+    "peso": 1.0952
+   },
+   {
+    "cod": "1140410500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92838137325355",
+    "fab": "SWING MOTOR 12V",
+    "mock": "SIM",
+    "peso": 0.0592
+   },
+   {
+    "cod": "1130310500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91943277259513",
+    "fab": "INDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.3108
+   },
+   {
+    "cod": "1100710500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "91717109565807",
+    "fab": "MAIN CONTROL BOX HOUSING",
+    "mock": "SIM",
+    "peso": 0.222
+   },
+   {
+    "cod": "1160210500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "94554637192477",
+    "fab": "CARTON BOX INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.406
+   },
+   {
+    "cod": "1160510500",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "98567141276849",
+    "fab": "EPS PACKING SET INDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.3256
+   },
+   {
+    "cod": "1110610504",
+    "und": "IDU",
+    "qtd": 1,
+    "pn": "92473860129554",
+    "fab": "EVAPORATOR COIL ASSEMBLY 30K",
+    "mock": "SIM",
+    "peso": 6.512
+   },
+   {
+    "cod": "1100510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "95105285625016",
+    "fab": "OUTDOOR AXIAL FAN BLADE",
+    "mock": "SIM",
+    "peso": 0.5624
+   },
+   {
+    "cod": "1100610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94374170291720",
+    "fab": "FAN PROTECTIVE GRILLE",
+    "mock": "SIM",
+    "peso": 0.3996
+   },
+   {
+    "cod": "1140210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97089610785414",
+    "fab": "OUTDOOR FAN MOTOR",
+    "mock": "SIM",
+    "peso": 2.146
+   },
+   {
+    "cod": "1150210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93465760759809",
+    "fab": "OUTDOOR TOP COVER",
+    "mock": "SIM",
+    "peso": 1.2136
+   },
+   {
+    "cod": "1150310500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92100041431672",
+    "fab": "SIDE PANEL RIGHT",
+    "mock": "SIM",
+    "peso": 0.9768
+   },
+   {
+    "cod": "1150410500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "94176560835043",
+    "fab": "OUTDOOR FRONT PANEL",
+    "mock": "SIM",
+    "peso": 1.7908
+   },
+   {
+    "cod": "1150510500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93985785832049",
+    "fab": "BASE PAN ASSEMBLY",
+    "mock": "SIM",
+    "peso": 2.3088
+   },
+   {
+    "cod": "1150610500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "92102442774027",
+    "fab": "FAN MOTOR BRACKET",
+    "mock": "SIM",
+    "peso": 0.4292
+   },
+   {
+    "cod": "1150710500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91247415259704",
+    "fab": "PARTITION PLATE",
+    "mock": "SIM",
+    "peso": 0.5032
+   },
+   {
+    "cod": "1170110500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98486705178010",
+    "fab": "SERVICE VALVE 3/8 GAS SIDE",
+    "mock": "SIM",
+    "peso": 0.3108
+   },
+   {
+    "cod": "1170210500",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "93981595010212",
+    "fab": "SERVICE VALVE 1/4 LIQUID SIDE",
+    "mock": "SIM",
+    "peso": 0.2072
+   },
+   {
+    "cod": "1130310501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "98513535567914",
+    "fab": "OUTDOOR CONTROL PCB ASSEMBLY",
+    "mock": "SIM",
+    "peso": 0.4884
+   },
+   {
+    "cod": "1160210501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91054289440769",
+    "fab": "CARTON BOX OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 1.998
+   },
+   {
+    "cod": "1160510501",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "96335948978149",
+    "fab": "EPS PACKING SET OUTDOOR UNIT",
+    "mock": "SIM",
+    "peso": 0.4588
+   },
+   {
+    "cod": "1110510504",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "91136819908628",
+    "fab": "CONDENSER COIL ASSEMBLY 30K",
+    "mock": "SIM",
+    "peso": 8.88
+   },
+   {
+    "cod": "1140110504",
+    "und": "ODU",
+    "qtd": 1,
+    "pn": "97944925424542",
+    "fab": "ROTARY COMPRESSOR 30K",
+    "mock": "SIM",
+    "peso": 23.532
+   }
+  ]
+ }
+}

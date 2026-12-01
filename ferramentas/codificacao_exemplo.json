@@ -1,0 +1,42 @@
+{
+  "_descricao": "Codificação de exemplo (fictícia) do B.O.M.: 10 dígitos = TIPO(1) + GRUPO(2) + SUBGRUPO(2) + ORIGEM(1) + SEQUENCIAL(4). Usada por aplicar_codificacao.py para escrever as abas 'Mapa Grupo x Subgrupo', 'CODIFICAÇÃO_AC', 'Regra de Codificação' e 'Próximo Sequencial' do BOM.",
+  "tipos": [["Componente", "1"], ["Conjunto", "2"]],
+  "origens": [["Nacional", "0"], ["Importado", "1"], ["Fabricação Interna", "2"]],
+  "grupos": [
+    {"cod": "10", "nome": "Gabinete e Plásticos", "tipo": "1", "subs": {
+      "01": "Gabinete da evaporadora", "02": "Frente do gabinete", "03": "Defletor de ar", "04": "Ventilador tangencial",
+      "05": "Hélice axial", "06": "Grade de proteção", "07": "Caixa elétrica", "08": "Tampa plástica",
+      "09": "Filtro de ar", "10": "Base plástica", "99": "Outros"}},
+    {"cod": "11", "nome": "Tubos e Trocadores", "tipo": "1", "subs": {
+      "01": "Capilar de expansão", "02": "Tubo de sucção", "03": "Tubo de descarga", "04": "Cabeamento",
+      "05": "Serpentina da condensadora", "06": "Serpentina da evaporadora", "07": "Válvula reversora",
+      "08": "Tubo de interligação", "99": "Outros"}},
+    {"cod": "12", "nome": "Borrachas e Vedações", "tipo": "1", "subs": {
+      "01": "Abraçadeira", "02": "Amortecedor", "03": "Espuma", "04": "Manta", "05": "Gaxeta", "06": "Bucha",
+      "99": "Outros"}},
+    {"cod": "13", "nome": "Eletrônica", "tipo": "1", "subs": {
+      "01": "Sensor", "02": "Bobina", "03": "Placa de controle", "04": "Módulo de conectividade",
+      "05": "Filtro de linha", "06": "Borne", "07": "Comando sem fio", "99": "Outros"}},
+    {"cod": "14", "nome": "Motores e Compressores", "tipo": "1", "subs": {
+      "01": "Compressor", "02": "Motor do ventilador externo", "03": "Motor do ventilador interno",
+      "04": "Motor de oscilação", "99": "Outros"}},
+    {"cod": "15", "nome": "Chaparia e Fixação", "tipo": "1", "subs": {
+      "01": "Fixadores", "02": "Cobertura superior", "03": "Painel lateral", "04": "Frente da condensadora",
+      "05": "Base metálica", "06": "Suporte do motor", "07": "Divisória", "08": "Suporte de válvulas",
+      "09": "Suporte de parede", "99": "Outros"}},
+    {"cod": "16", "nome": "Embalagem e Documentos", "tipo": "1", "subs": {
+      "01": "Manual", "02": "Caixa", "03": "Etiqueta adesiva", "04": "Saco plástico", "05": "Calço",
+      "06": "Fita", "99": "Outros"}},
+    {"cod": "17", "nome": "Válvulas de Serviço", "tipo": "1", "subs": {
+      "01": "Válvula de serviço - gás", "02": "Válvula de serviço - líquido", "99": "Outros"}},
+    {"cod": "20", "nome": "Mock-up Interno", "tipo": "2", "subs": {
+      "01": "9K", "02": "12K", "03": "18K", "04": "24K", "05": "30K", "99": "Outros"}},
+    {"cod": "21", "nome": "Mock-up Externo", "tipo": "2", "subs": {
+      "01": "9K", "02": "12K", "03": "18K", "04": "24K", "05": "30K", "99": "Outros"}},
+    {"cod": "30", "nome": "Rótulos Técnicos", "tipo": "1", "subs": {
+      "01": "Diagrama elétrico interno", "02": "Diagrama elétrico externo", "99": "Outros"}},
+    {"cod": "90", "nome": "Diversos", "tipo": "1", "subs": {
+      "01": "Material de solda", "02": "Fluido refrigerante", "03": "Feltro", "99": "Outros"}}
+  ],
+  "prefixo_mockup": {"IDU": "220", "ODU": "221"}
+}

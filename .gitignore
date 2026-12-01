@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Entradas e saídas dos agentes (cada execução gera arquivos novos)
+agentes/*/ENTRADA/*
+agentes/*/SAIDA/*
+!agentes/*/ENTRADA/.gitkeep
+!agentes/*/SAIDA/.gitkeep
+agentes/*/mapeamento.json
+BACKUPS/
+dados-ficticios/BOM/BACKUPS/
+
+# Excel / Office
+~$*
+*.tmp
+
+# Configurações locais
+.claude/settings.local.json
